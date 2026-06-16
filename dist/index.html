@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Financeiro</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <div class="min-h-screen bg-slate-50 p-6 text-slate-800">
+
+    <header class="flex items-center justify-between py-6 px-8 bg-white border-b border-gray-100">
+        <h1 class="text-xl font-bold text-indigo-600 whitespace-nowrap">Controle Financeiro</h1>
+        <nav class="flex items-center gap-8 text-gray-500 font-medium">
+            <a href="#" class="text-indigo-600 font-semibold">Dashboard</a>
+            <a href="#" class="hover:text-indigo-600 transition">Resumo</a>
+            <a href="#" class="hover:text-indigo-600 transition">Investimentos</a>
+            <a href="#" class="hover:text-indigo-600 transition">Gastos</a>
+            <a href="#" class="flex items-center gap-2 hover:text-indigo-600 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" />
+            </svg>
+            <span>Perfil</span>
+            </a>
+        </nav>
+    </header>
+    <main class="space-y-6">
+        <div>
+            <h2 class="text-3xl font-bold">Olá, Usuário 👋</h2>
+            <div class="mt-4 inline-flex items-center px-5 py-2.5 bg-indigo-600 text-white rounded-xl shadow-lg shadow-indigo-200 font-semibold">
+                Seu Saldo: R$ 5.420,00
+            </div>
+        </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm">
+        <h3 class="font-bold text-slate-500">Últimos gastos</h3>
+        <p class="text-2xl font-bold mt-2 text-slate-800">R$ 1.250,00</p>
+      </div>
+      <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm">
+        <h3 class="font-bold text-slate-500">Últimos investimentos</h3>
+        <p class="text-2xl font-bold mt-2 text-indigo-600">+ R$ 450,00</p>
+      </div>
+    </div>
+    <div class="flex justify-between items-center bg-white p-6 rounded-3xl border border-slate-100">
+      <button class="bg-slate-900 text-white px-8 py-3 rounded-2xl font-bold hover:bg-slate-800 transition">
+        + Adicionar transação
+      </button>
+      <div class="text-center">
+        <p class="text-sm font-bold text-slate-400 uppercase tracking-wider">Resumo mensal</p>
+        <div class="w-20 h-2 bg-indigo-100 rounded-full mt-2 overflow-hidden">
+          <div class="w-3/4 h-full bg-indigo-600 rounded-full"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</html>
