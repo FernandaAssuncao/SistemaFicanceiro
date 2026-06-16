@@ -1,0 +1,11 @@
+# Ignora pastas de dependências
+node_modules/
+
+# Ignora apenas o CSS gerado dentro da pasta dist, 
+# mas mantém o restante da pasta (incluindo o seu index.html)
+dist/css/styles.css
+
+# Ignora outros arquivos temporários
+.DS_Store
+Thumbs.db
+.env
